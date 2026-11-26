@@ -1,1 +1,1 @@
-daitcl/mihomo:v1.19.34
+ghcr.io/baarai/artex:v0.7.0
