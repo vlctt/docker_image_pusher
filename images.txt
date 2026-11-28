@@ -1,1 +1,3 @@
-ghcr.io/baarai/artex:v0.7.0
+container-registry.oracle.com/mysql/community-operator:8.4.5-2.1.7
+container-registry.oracle.com/mysql/community-server:8.4.5
+container-registry.oracle.com/mysql/community-router:8.4.5
