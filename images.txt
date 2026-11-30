@@ -1,3 +1,1 @@
-container-registry.oracle.com/mysql/community-operator:8.4.5-2.1.7
-container-registry.oracle.com/mysql/community-server:8.4.5
-container-registry.oracle.com/mysql/community-router:8.4.5
+docker.io/apache/iotdb:latest
